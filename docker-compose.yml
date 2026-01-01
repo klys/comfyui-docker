@@ -1,0 +1,16 @@
+services:
+  comfyui:
+    container_name: comfyui
+    image: docklys/comfyui:latest
+    restart: always
+    ports: 
+      - "8188:8188" 
+    volumes: 
+      - /tower2/ComfyUI/models:/ComfyUI/models
+    deploy: 
+      resources: 
+        reservations: 
+          devices: 
+            - driver: nvidia 
+              count: all 
+              capabilities: [gpu]

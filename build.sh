@@ -1,0 +1,1 @@
+sudo docker build . -t docker.io/docklys/comfyui:latest
